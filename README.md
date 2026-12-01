@@ -1,4 +1,4 @@
-Morphs EXIF-Zero — Metadata Scrubber, Converter & Zero-RAM Batch Optimizer
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/004ad696-3a1f-41ee-8321-e3d8a1eb3ab4" />
 
 Morphs EXIF-Zero is a lightweight, 100% on-device privacy utility that strips
 hidden tracking metadata from your photos and archives without ever uploading
