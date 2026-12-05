@@ -1,4 +1,5 @@
-<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/004ad696-3a1f-41ee-8321-e3d8a1eb3ab4" />
+
+<img width="896" height="387" alt="image" src="https://github.com/user-attachments/assets/aaa95efd-a2e9-4d1e-ba93-464579c9de66" />
 
 Morphs EXIF-Zero is a lightweight, 100% on-device privacy utility that strips
 hidden tracking metadata from your photos and archives without ever uploading
